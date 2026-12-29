@@ -1,0 +1,2 @@
+# Proyek ini menggunakan Python standard library.
+# Tidak memerlukan dependensi eksternal.
