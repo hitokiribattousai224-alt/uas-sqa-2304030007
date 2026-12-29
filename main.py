@@ -1,0 +1,17 @@
+from nilai import nilai_akhir, huruf_mutu
+
+print("=== PROGRAM PENGHITUNG NILAI MAHASISWA ===")
+
+tugas = float(input("Masukkan nilai tugas: "))
+uts = float(input("Masukkan nilai UTS: "))
+uas = float(input("Masukkan nilai UAS: "))
+
+hasil = nilai_akhir(tugas, uts, uas)
+grade = huruf_mutu(hasil)
+
+print("\n=== HASIL PERHITUNGAN ===")
+print("Nilai Tugas :", tugas)
+print("Nilai UTS   :", uts)
+print("Nilai UAS   :", uas)
+print("Nilai Akhir :", hasil)
+print("Huruf Mutu  :", grade)
