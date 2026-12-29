@@ -82,3 +82,11 @@ py main.py
 
 Python 3.14.5
 
+## Validasi Input
+Nilai tugas, UTS, dan UAS harus berupa angka dari 0 sampai 100.
+
+| Input | Pesan |
+|---|---|
+| Di bawah 0 atau di atas 100 | `Error: Nilai harus berada di antara 0 sampai 100` |
+| Bukan angka atau kosong | `Error: Masukkan nilai berupa angka.` |
+
