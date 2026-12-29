@@ -19,4 +19,7 @@ try:
     print("Huruf Mutu  :", grade)
 
 except ValueError as e:
-    print("Error:", e)
+    if "could not convert string to float" in str(e):
+        print("Error: Masukkan nilai berupa angka.")
+    else:
+        print("Error:", e)
